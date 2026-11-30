@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T12:38:27.187637",
-  "last_digest_date": "2026-11-29",
+  "updated_at": "2026-11-30T13:06:23.155918",
+  "last_digest_date": "2026-11-30",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 3,
@@ -140,7 +140,7 @@
       "url": "https://sto.or.kr/unitrcrit/AI%ED%98%81%EC%8B%A0%ED%8C%80-2026-%EC%84%9C%EC%9A%B8%EA%B4%80%EA%B4%91-%ED%94%84%EB%A1%AC%ED%94%84%ED%86%A4-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-%EA%B3%B5%EA%B3%A0-119~1129_/16809",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
       "last_alert_at": "2026-11-18T20:10:20.707708",
       "alert_history": [
@@ -180,7 +180,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.187584",
+      "last_alert_at": "2026-11-30T13:06:23.154123",
       "alert_history": [
         "NEW",
         "D-3",
@@ -201,11 +201,12 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.186022",
+      "last_alert_at": "2026-11-30T13:06:23.155881",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -298,7 +299,7 @@
       "url": "https://ccei.creativekorea.or.kr/ulsan/service/program_view.do?no=10647&rnum=2&sMenuType=00040002&mainGo=Y",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-20T16:15:01.032049+09:00",
       "last_alert_at": "2026-11-29T12:38:27.186008",
       "alert_history": [
@@ -322,7 +323,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-21T16:06:47.270424+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.187593",
+      "last_alert_at": "2026-11-30T13:06:23.154162",
       "alert_history": [
         "NEW",
         "D-3",
@@ -341,7 +342,7 @@
       "url": "https://prompt2026.sto.or.kr",
       "description": "생성형 AI 패러다임 전환에 발맞추어 외부 데이터 및 시스템과 실시간 연동되는 차세대 서울관광 서비스를 발굴합니다. 시민·청년·현업 개발자의 AI 활용 역량을 통해 참신한 아이디어를 도출하고, AI 코딩 에이전트 및 프롬프트 엔지니어링 도구를 적극 활용하여 24시간 내에 실제 구동 가능한 웹·앱·에이전트 서비스를 구현합니다. Track 1: 내 손안의 AI 컨시어지 외래 관광객의 주요 불편사항(교통, 결제, 언어, 일정 등)을 해소하는 실시간 맞춤형 외국인 컨시어지 서비스 프로토타이핑 Track 2: 서울관광 데이터의 재발견 서울관광재단 보유 데이터셋 및 공공데이터를 기반으로 새로운 관광 인사이트 및 편의를 제공하는 신규 서비스 개발",
       "source": "thinkyou",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-22T05:52:51.242828",
       "last_alert_at": "2026-11-29T12:38:27.185973",
       "alert_history": [
@@ -365,7 +366,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-11-29T12:38:27.186045",
+      "last_alert_at": "2026-11-30T13:06:23.154194",
       "alert_history": [
         "NEW"
       ]
@@ -384,7 +385,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-11-29T12:38:27.186053",
+      "last_alert_at": "2026-11-30T13:06:23.154204",
       "alert_history": [
         "NEW"
       ]
@@ -403,7 +404,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-11-29T12:38:27.186047",
+      "last_alert_at": "2026-11-30T13:06:23.154197",
       "alert_history": [
         "NEW",
         "D-3"
@@ -423,7 +424,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:20.008757",
-      "last_alert_at": "2026-11-29T12:38:27.186026",
+      "last_alert_at": "2026-11-30T13:06:23.154175",
       "alert_history": [
         "NEW",
         "D-7"
@@ -443,7 +444,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-11-29T12:38:27.186049",
+      "last_alert_at": "2026-11-30T13:06:23.154199",
       "alert_history": [
         "NEW"
       ]
@@ -460,7 +461,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScueVSEJljfrYqCCdVCIQGqQuhkAJNI6XSQK__a9J4iYlspmw/viewform",
       "description": "응모주제 기획/아이디어 . 2026 SVC Seoul AI 해커톤 with 현대건설 참가팀 모집 우리 아파트의 일상을 더 편리하게 만드는 AI 아이디어, 현대건설과 함께 도전해 보세요! 「2026 SVC Seoul AI 해커톤 with 현대건설」은 국내 대학(원)생들이 팀으로 참여해 AI를 활용한 주거생활 문제 해결 아이디어를 기획하고 구현하는 해커톤입니다. 아파트 생활 정보 안내부터 조경공간 설계, 우리집 에너지 관리까지. 생활 속 문제를 발견하고 AI 서비스로 구체화하는 데 관심 있는 대학(원)생 여러분의 많은 참여 바랍니다. 모집 대상 및 규모 • 대상: 국내 대학교에 재학·휴학 중인 대학생 및 대학원생 • 규모: 60인 내외, 팀 단위 20개 팀 해커톤 주제 아래 지정과제 중 1개를 선택하여 참여합니",
       "source": "coworker",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-23T16:38:51.254189",
       "last_alert_at": "2026-11-29T12:38:27.186004",
       "alert_history": [
@@ -502,7 +503,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.186039",
+      "last_alert_at": "2026-11-30T13:06:23.154184",
       "alert_history": [
         "NEW"
       ]
@@ -521,7 +522,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-11-29T12:38:27.186041",
+      "last_alert_at": "2026-11-30T13:06:23.154188",
       "alert_history": [
         "NEW"
       ]
@@ -540,7 +541,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.187602",
+      "last_alert_at": "2026-11-30T13:06:23.154180",
       "alert_history": [
         "NEW",
         "D-7"
@@ -560,7 +561,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-11-29T12:38:27.187598",
+      "last_alert_at": "2026-11-30T13:06:23.154178",
       "alert_history": [
         "NEW",
         "D-7"
@@ -580,7 +581,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-11-29T12:38:27.186051",
+      "last_alert_at": "2026-11-30T13:06:23.154201",
       "alert_history": [
         "NEW"
       ]
@@ -599,7 +600,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-11-29T12:38:27.186043",
+      "last_alert_at": "2026-11-30T13:06:23.154192",
       "alert_history": [
         "NEW"
       ]
