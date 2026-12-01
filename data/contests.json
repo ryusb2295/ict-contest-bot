@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T13:06:23.155918",
-  "last_digest_date": "2026-11-30",
+  "updated_at": "2026-12-01T20:41:47.411982",
+  "last_digest_date": "2026-12-01",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 3,
     "daker": 0,
-    "thinkyou": 3,
-    "coworker": 3,
-    "contestkorea": 7
+    "thinkyou": 4,
+    "coworker": 2,
+    "contestkorea": 6
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -121,7 +121,7 @@
       "url": "https://aimk.ai",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
       "last_alert_at": "2026-11-18T20:10:19.976144",
       "alert_history": [
@@ -178,7 +178,7 @@
       "url": "https://www.dgucenter.or.kr/bbs/board.php?bo_table=notice&wr_id=744",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
       "last_alert_at": "2026-11-30T13:06:23.154123",
       "alert_history": [
@@ -201,7 +201,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
-      "last_alert_at": "2026-11-30T13:06:23.155881",
+      "last_alert_at": "2026-12-01T20:41:47.410541",
       "alert_history": [
         "NEW",
         "D-7",
@@ -321,7 +321,7 @@
       "url": "https://www.data1window.kr/ntcMttr/detail?pstTypeCd=001&pstSn=353",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-21T16:06:47.270424+09:00",
       "last_alert_at": "2026-11-30T13:06:23.154162",
       "alert_history": [
@@ -366,7 +366,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-11-30T13:06:23.154194",
+      "last_alert_at": "2026-12-01T20:41:47.410605",
       "alert_history": [
         "NEW"
       ]
@@ -385,7 +385,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-11-30T13:06:23.154204",
+      "last_alert_at": "2026-12-01T20:41:47.410614",
       "alert_history": [
         "NEW"
       ]
@@ -404,7 +404,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-11-30T13:06:23.154197",
+      "last_alert_at": "2026-12-01T20:41:47.410607",
       "alert_history": [
         "NEW",
         "D-3"
@@ -424,10 +424,11 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:20.008757",
-      "last_alert_at": "2026-11-30T13:06:23.154175",
+      "last_alert_at": "2026-12-01T20:41:47.411950",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -444,7 +445,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-11-30T13:06:23.154199",
+      "last_alert_at": "2026-12-01T20:41:47.410609",
       "alert_history": [
         "NEW"
       ]
@@ -503,7 +504,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
-      "last_alert_at": "2026-11-30T13:06:23.154184",
+      "last_alert_at": "2026-12-01T20:41:47.410596",
       "alert_history": [
         "NEW"
       ]
@@ -522,7 +523,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-11-30T13:06:23.154188",
+      "last_alert_at": "2026-12-01T20:41:47.410598",
       "alert_history": [
         "NEW"
       ]
@@ -541,7 +542,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-11-30T13:06:23.154180",
+      "last_alert_at": "2026-12-01T20:41:47.410593",
       "alert_history": [
         "NEW",
         "D-7"
@@ -561,7 +562,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-11-30T13:06:23.154178",
+      "last_alert_at": "2026-12-01T20:41:47.410591",
       "alert_history": [
         "NEW",
         "D-7"
@@ -581,7 +582,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-11-30T13:06:23.154201",
+      "last_alert_at": "2026-12-01T20:41:47.410612",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +601,26 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-11-30T13:06:23.154192",
+      "last_alert_at": "2026-12-01T20:41:47.410601",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "0914121d18479739",
+      "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
+      "organizer": "매일경제",
+      "category": "아이디어/마케팅, 과학/공학",
+      "target": "- 나이, 직업, 전공, 개발 경험과 관계없이 누구나 - 개인 참가 - 참가비 무료 - 선착순 1,000명 모집",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-20",
+      "event_date": null,
+      "url": "https://challenge.vibe-x.app/abouts",
+      "description": "AladdinX AI를 활용한 앱 개발 및 출시 개발 경험이 없어도 누구나 AI를 활용해 자신의 아이디어를 실제 서비스로 구현하고, 창업에 도전할 수 있는 경진대회입니다.",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-01T20:40:44.181451",
+      "last_alert_at": "2026-12-01T20:41:47.411956",
       "alert_history": [
         "NEW"
       ]
