@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T20:41:47.411982",
-  "last_digest_date": "2026-12-01",
+  "updated_at": "2026-12-03T03:07:02.394987",
+  "last_digest_date": "2026-12-03",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 3,
+    "wevity": 1,
     "daker": 0,
-    "thinkyou": 4,
-    "coworker": 2,
-    "contestkorea": 6
+    "thinkyou": 5,
+    "coworker": 1,
+    "contestkorea": 4
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -199,7 +199,7 @@
       "url": "https://www.wevity.com?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112160",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-18T20:09:56.830713+09:00",
       "last_alert_at": "2026-12-01T20:41:47.410541",
       "alert_history": [
@@ -366,7 +366,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-12-01T20:41:47.410605",
+      "last_alert_at": "2026-12-03T03:07:02.393147",
       "alert_history": [
         "NEW"
       ]
@@ -385,7 +385,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-01T20:41:47.410614",
+      "last_alert_at": "2026-12-03T03:07:02.393163",
       "alert_history": [
         "NEW"
       ]
@@ -404,7 +404,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-12-01T20:41:47.410607",
+      "last_alert_at": "2026-12-03T03:07:02.393151",
       "alert_history": [
         "NEW",
         "D-3"
@@ -424,11 +424,12 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:20.008757",
-      "last_alert_at": "2026-12-01T20:41:47.411950",
+      "last_alert_at": "2026-12-03T03:07:02.394928",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -445,7 +446,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-12-01T20:41:47.410609",
+      "last_alert_at": "2026-12-03T03:07:02.393153",
       "alert_history": [
         "NEW"
       ]
@@ -504,7 +505,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
-      "last_alert_at": "2026-12-01T20:41:47.410596",
+      "last_alert_at": "2026-12-03T03:07:02.393133",
       "alert_history": [
         "NEW"
       ]
@@ -523,9 +524,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-12-01T20:41:47.410598",
+      "last_alert_at": "2026-12-03T03:07:02.394946",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -542,10 +544,11 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-12-01T20:41:47.410593",
+      "last_alert_at": "2026-12-03T03:07:02.394941",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -562,10 +565,11 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-12-01T20:41:47.410591",
+      "last_alert_at": "2026-12-03T03:07:02.394936",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -582,7 +586,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-01T20:41:47.410612",
+      "last_alert_at": "2026-12-03T03:07:02.393158",
       "alert_history": [
         "NEW"
       ]
@@ -601,7 +605,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-12-01T20:41:47.410601",
+      "last_alert_at": "2026-12-03T03:07:02.393145",
       "alert_history": [
         "NEW"
       ]
@@ -620,7 +624,26 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-01T20:41:47.411956",
+      "last_alert_at": "2026-12-03T03:07:02.393156",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "aeea0b330400e1a0",
+      "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP",
+      "organizer": "데이콘",
+      "category": "아이디어/마케팅, 과학/공학",
+      "target": "○ 응모자격 일반인, 학생 등 누구나 참가 가능",
+      "apply_start": "2026-12-02",
+      "apply_end": "2027-01-04",
+      "event_date": null,
+      "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
+      "description": "○ 응모 주제 AI를 활용한 대회 서비스 및 대회 운영 개선",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-03T03:06:08.357036",
+      "last_alert_at": "2026-12-03T03:07:02.394952",
       "alert_history": [
         "NEW"
       ]
