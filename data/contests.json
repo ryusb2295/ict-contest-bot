@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T03:07:02.394987",
-  "last_digest_date": "2026-12-03",
+  "updated_at": "2026-12-04T07:04:40.863979",
+  "last_digest_date": "2026-12-04",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 1,
+    "wevity": 0,
     "daker": 0,
     "thinkyou": 5,
-    "coworker": 1,
-    "contestkorea": 4
+    "coworker": 4,
+    "contestkorea": 6
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -366,9 +366,10 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-12-03T03:07:02.393147",
+      "last_alert_at": "2026-12-04T07:04:40.863930",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -385,7 +386,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-03T03:07:02.393163",
+      "last_alert_at": "2026-12-04T07:04:40.861836",
       "alert_history": [
         "NEW"
       ]
@@ -404,7 +405,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-12-03T03:07:02.393151",
+      "last_alert_at": "2026-12-04T07:04:40.861826",
       "alert_history": [
         "NEW",
         "D-3"
@@ -424,7 +425,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:20.008757",
-      "last_alert_at": "2026-12-03T03:07:02.394928",
+      "last_alert_at": "2026-12-04T07:04:40.861746",
       "alert_history": [
         "NEW",
         "D-7",
@@ -446,7 +447,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-12-03T03:07:02.393153",
+      "last_alert_at": "2026-12-04T07:04:40.861828",
       "alert_history": [
         "NEW"
       ]
@@ -505,7 +506,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
-      "last_alert_at": "2026-12-03T03:07:02.393133",
+      "last_alert_at": "2026-12-04T07:04:40.861800",
       "alert_history": [
         "NEW"
       ]
@@ -524,7 +525,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-12-03T03:07:02.394946",
+      "last_alert_at": "2026-12-04T07:04:40.861802",
       "alert_history": [
         "NEW",
         "D-7"
@@ -544,7 +545,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-12-03T03:07:02.394941",
+      "last_alert_at": "2026-12-04T07:04:40.861797",
       "alert_history": [
         "NEW",
         "D-7",
@@ -565,7 +566,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
-      "last_alert_at": "2026-12-03T03:07:02.394936",
+      "last_alert_at": "2026-12-04T07:04:40.861794",
       "alert_history": [
         "NEW",
         "D-7",
@@ -586,7 +587,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-03T03:07:02.393158",
+      "last_alert_at": "2026-12-04T07:04:40.861832",
       "alert_history": [
         "NEW"
       ]
@@ -605,9 +606,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-12-03T03:07:02.393145",
+      "last_alert_at": "2026-12-04T07:04:40.863919",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -624,7 +626,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-03T03:07:02.393156",
+      "last_alert_at": "2026-12-04T07:04:40.861830",
       "alert_history": [
         "NEW"
       ]
@@ -643,9 +645,29 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-03T03:07:02.394952",
+      "last_alert_at": "2026-12-04T07:04:40.861834",
       "alert_history": [
         "NEW"
+      ]
+    },
+    {
+      "id": "0dc1697caa8b2544",
+      "title": "제주·인천·AWS 글로벌 AI × SPACE 챌린지 참가자 모집",
+      "organizer": "제주특별자치도",
+      "category": "대외/봉사활동",
+      "target": "대학생",
+      "apply_start": "2026-11-23",
+      "apply_end": "2026-12-11",
+      "event_date": null,
+      "url": "https://vast-ski-3bf.notion.site/AWS-AI-SPACE-41d6346862fc801e958ee0c9b2e7730a",
+      "description": "응모주제 대외/봉사활동 제주·인천·AWS 글로벌 AI × SPACE 챌린지 참가자 모집 AI와 우주·항공 분야를 함께 배우고, 제주에서 실제 프로젝트와 해커톤까지 경험할 대학생·대학원생 및 외국인 유학생을 모집합니다. AWS 기반 AI·데이터 교육부터 위성·항공 데이터 분석, 제주 현장 프로젝트, 멘토링, SPACE 해커톤까지 전 과정을 단계적으로 경험할 수 있는 프로그램입니다. 주요 일정 온라인 교육 • 개별 온라인 교육: 2026년 12월 14일(월) ~ 12월 20일(일) • 실시간 온라인 교육: 2026년 12월 21일(월), 22일(화), 28일(월), 29일(화) 제주 현장교육 • 2027년 1월 4일(월) ~ 1월 22일(금) • 장소: 제주한라대학교 및 이스트소프트 제주 캠퍼스 SPACE 해커",
+      "source": "coworker",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-04T07:04:05.742947",
+      "last_alert_at": "2026-12-04T07:04:40.863939",
+      "alert_history": [
+        "NEW",
+        "D-7"
       ]
     }
   ]
