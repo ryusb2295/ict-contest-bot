@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T07:04:40.863979",
+  "updated_at": "2026-12-04T20:30:41.411618",
   "last_digest_date": "2026-12-04",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 0,
     "daker": 0,
-    "thinkyou": 5,
-    "coworker": 4,
+    "thinkyou": 6,
+    "coworker": 2,
     "contestkorea": 6
   },
   "partial_digest_date": null,
@@ -669,6 +669,23 @@
         "NEW",
         "D-7"
       ]
+    },
+    {
+      "id": "a52c9b32a6b94cfe",
+      "title": "2026 LangChain Personal Agent Hackathon",
+      "organizer": "LangChain KR(랭체인코리아)",
+      "category": "아이디어/마케팅, 과학/공학",
+      "target": "- LangChain·AI 에이전트 개발에 관심 있는 누구나 - 개인 또는 팀 참가 가능",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-21",
+      "event_date": null,
+      "url": "https://aifactory.space/ko/competitions/9326",
+      "description": "\"내가 매번 묻지 않아도 무엇을 해야 하는지 알아차리고, 실제로 도움이 되는 다음 단계까지 준비할 수 있는가?\" - 랭체인 Deep Agents로 한 사람의 업무·학습·생활을 돕는 AI 에이전트 개발\r\n- 분야와 화면 형태는 자유이며, 각 작품이 자기 사용자의 문제를 얼마나 잘 해결하는지 같은 기준으로 심사 [주제 예시] 1) 업무 비서: 수정 견적으로 금액이 결재 한도를 넘으면 결재 요청을 준비\r\n2) 학습 코치: 같은 개념에서 다시 틀리면 난이도 대신 설명 방식을 바꿈\r\n3) 기회 탐색 비서: 마감이 임박해도 지원 자격이 맞지 않으면 추천하지 않음\r\n4) 생활 일정 비서: 장소 변경으로 이동이 어려워지면 대안을 제시 [최소 구현 범위] - 사용자: 대상, 목표, 선호 한 가지를 정의\r\n- 입력: 파일 도",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-04T20:29:47.355134",
+      "last_alert_at": null,
+      "alert_history": []
     }
   ]
 }
