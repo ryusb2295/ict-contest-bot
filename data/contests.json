@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T12:48:37.662876",
-  "last_digest_date": "2026-12-06",
+  "updated_at": "2026-12-07T13:10:14.126906",
+  "last_digest_date": "2026-12-07",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 0,
@@ -366,7 +366,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-12-06T12:48:37.661408",
+      "last_alert_at": "2026-12-07T13:10:14.124907",
       "alert_history": [
         "NEW",
         "D-7"
@@ -386,7 +386,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-06T12:48:37.661427",
+      "last_alert_at": "2026-12-07T13:10:14.124958",
       "alert_history": [
         "NEW"
       ]
@@ -405,7 +405,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-12-06T12:48:37.661416",
+      "last_alert_at": "2026-12-07T13:10:14.124914",
       "alert_history": [
         "NEW",
         "D-3",
@@ -448,9 +448,10 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-12-06T12:48:37.661419",
+      "last_alert_at": "2026-12-07T13:10:14.126868",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -507,7 +508,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
-      "last_alert_at": "2026-12-06T12:48:37.662849",
+      "last_alert_at": "2026-12-07T13:10:14.124857",
       "alert_history": [
         "NEW",
         "D-3"
@@ -527,10 +528,11 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-12-06T12:48:37.661404",
+      "last_alert_at": "2026-12-07T13:10:14.126858",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -545,7 +547,7 @@
       "url": "https://www.kps.co.kr/web/Board/47820/detailView.do?pageIndex=1&menu=2467",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
       "last_alert_at": "2026-12-06T12:48:37.661396",
       "alert_history": [
@@ -567,7 +569,7 @@
       "url": "https://hackathon.imaginationgroup.co.kr/kwater",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-26T13:51:32.295740+09:00",
       "last_alert_at": "2026-12-06T12:48:37.661346",
       "alert_history": [
@@ -591,7 +593,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-06T12:48:37.661424",
+      "last_alert_at": "2026-12-07T13:10:14.124953",
       "alert_history": [
         "NEW"
       ]
@@ -610,7 +612,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-12-06T12:48:37.661406",
+      "last_alert_at": "2026-12-07T13:10:14.124904",
       "alert_history": [
         "NEW",
         "D-7"
@@ -630,7 +632,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-06T12:48:37.661420",
+      "last_alert_at": "2026-12-07T13:10:14.124948",
       "alert_history": [
         "NEW"
       ]
@@ -649,7 +651,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-06T12:48:37.661426",
+      "last_alert_at": "2026-12-07T13:10:14.124956",
       "alert_history": [
         "NEW"
       ]
@@ -668,7 +670,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T07:04:05.742947",
-      "last_alert_at": "2026-12-06T12:48:37.661412",
+      "last_alert_at": "2026-12-07T13:10:14.124910",
       "alert_history": [
         "NEW",
         "D-7"
@@ -688,7 +690,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T20:29:47.355134",
-      "last_alert_at": "2026-12-06T12:48:37.661422",
+      "last_alert_at": "2026-12-07T13:10:14.124951",
       "alert_history": [
         "NEW"
       ]
