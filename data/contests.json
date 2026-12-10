@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09T16:37:12.291460",
-  "last_digest_date": "2026-12-09",
+  "updated_at": "2026-12-10T20:13:23.311124",
+  "last_digest_date": "2026-12-10",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 1,
     "daker": 0,
-    "thinkyou": 5,
-    "coworker": 2,
+    "thinkyou": 6,
+    "coworker": 1,
     "contestkorea": 4
   },
   "partial_digest_date": null,
@@ -366,11 +366,12 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:05.711320",
-      "last_alert_at": "2026-12-09T16:37:12.289984",
+      "last_alert_at": "2026-12-10T20:13:23.311076",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -387,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-09T16:37:12.290008",
+      "last_alert_at": "2026-12-10T20:13:23.309177",
       "alert_history": [
         "NEW"
       ]
@@ -406,7 +407,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:17.430949",
-      "last_alert_at": "2026-12-09T16:37:12.289993",
+      "last_alert_at": "2026-12-10T20:13:23.309157",
       "alert_history": [
         "NEW",
         "D-3",
@@ -449,7 +450,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-12-09T16:37:12.289997",
+      "last_alert_at": "2026-12-10T20:13:23.309159",
       "alert_history": [
         "NEW",
         "D-7"
@@ -507,7 +508,7 @@
       "url": "https://kubic.kmu.ac.kr/kubic2025/35015/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa3ViaWMyMDI1JTJGMjQ0MSUyRjI0MTkxNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJn",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-25T08:13:01.843898+09:00",
       "last_alert_at": "2026-12-09T16:37:12.289942",
       "alert_history": [
@@ -530,7 +531,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-25T14:38:32.175036",
-      "last_alert_at": "2026-12-09T16:37:12.291420",
+      "last_alert_at": "2026-12-10T20:13:23.309088",
       "alert_history": [
         "NEW",
         "D-7",
@@ -596,7 +597,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-09T16:37:12.290003",
+      "last_alert_at": "2026-12-10T20:13:23.309170",
       "alert_history": [
         "NEW"
       ]
@@ -615,11 +616,12 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-11-28T13:39:43.406058",
-      "last_alert_at": "2026-12-09T16:37:12.289982",
+      "last_alert_at": "2026-12-10T20:13:23.311068",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -636,7 +638,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-09T16:37:12.289999",
+      "last_alert_at": "2026-12-10T20:13:23.309166",
       "alert_history": [
         "NEW"
       ]
@@ -655,7 +657,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-09T16:37:12.290006",
+      "last_alert_at": "2026-12-10T20:13:23.309175",
       "alert_history": [
         "NEW"
       ]
@@ -674,11 +676,12 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T07:04:05.742947",
-      "last_alert_at": "2026-12-09T16:37:12.289986",
+      "last_alert_at": "2026-12-10T20:13:23.311080",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -687,7 +690,7 @@
       "organizer": "LangChain KR(랭체인코리아)",
       "category": "아이디어/마케팅, 과학/공학",
       "target": "- LangChain·AI 에이전트 개발에 관심 있는 누구나 - 개인 또는 팀 참가 가능",
-      "apply_start": "2026-12-07",
+      "apply_start": "2026-12-01",
       "apply_end": "2026-12-21",
       "event_date": null,
       "url": "https://aifactory.space/ko/competitions/9326",
@@ -695,7 +698,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T20:29:47.355134",
-      "last_alert_at": "2026-12-09T16:37:12.290001",
+      "last_alert_at": "2026-12-10T20:13:23.309168",
       "alert_history": [
         "NEW"
       ]
@@ -714,7 +717,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-09T16:37:12.291428",
+      "last_alert_at": "2026-12-10T20:13:23.309173",
       "alert_history": [
         "NEW"
       ]
@@ -733,7 +736,27 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:36:43.734341",
-      "last_alert_at": "2026-12-09T16:37:12.291426",
+      "last_alert_at": "2026-12-10T20:13:23.311084",
+      "alert_history": [
+        "NEW",
+        "D-1"
+      ]
+    },
+    {
+      "id": "6a583039d73c336e",
+      "title": "2027 원자력 AI 부트캠프",
+      "organizer": "한국원자력협력재단",
+      "category": "학술/논문, 과학/공학",
+      "target": "- 이공계 학부생 및 대학원생(휴학생, 졸업생 지원 가능)",
+      "apply_start": "2026-11-26",
+      "apply_end": "2026-12-20",
+      "event_date": null,
+      "url": "https://www.konicof.or.kr/neti/html/sub05/0501.html?mode=V&no=41af0915179ff71c4d865dab55e8821f&GotoPage=1&category=",
+      "description": "- 주제 : 머신러닝 기반 원자력 열수력 시뮬레이션 대리모델 개발 - 내용 : 원자력과 AI에 특화된 실무역량을 키우고자 하는 이공계 대학(원)생을 모집하여 집중교육 운영 - 진행장소 : 온라인 및 오프라인(한양대학교 서울캠퍼스)",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-10T20:12:19.127889",
+      "last_alert_at": "2026-12-10T20:13:23.311089",
       "alert_history": [
         "NEW"
       ]
