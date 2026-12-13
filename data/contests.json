@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T21:17:00.911069",
-  "last_digest_date": "2026-12-12",
+  "updated_at": "2026-12-13T18:58:42.051082",
+  "last_digest_date": "2026-12-13",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 1,
+    "wevity": 2,
     "daker": 0,
     "thinkyou": 6,
-    "coworker": 2,
-    "contestkorea": 2
+    "coworker": 3,
+    "contestkorea": 1
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-12T21:17:00.908917",
+      "last_alert_at": "2026-12-13T18:58:42.049140",
       "alert_history": [
         "NEW"
       ]
@@ -405,7 +405,7 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611160001",
       "description": "",
       "source": "contestkorea",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-22T16:06:17.430949",
       "last_alert_at": "2026-12-12T21:17:00.908849",
       "alert_history": [
@@ -451,11 +451,12 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:22.573067",
-      "last_alert_at": "2026-12-12T21:17:00.908894",
+      "last_alert_at": "2026-12-13T18:58:42.051034",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -599,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-12T21:17:00.908907",
+      "last_alert_at": "2026-12-13T18:58:42.049130",
       "alert_history": [
         "NEW"
       ]
@@ -640,9 +641,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-12T21:17:00.908900",
+      "last_alert_at": "2026-12-13T18:58:42.051042",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -659,7 +661,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-12T21:17:00.908914",
+      "last_alert_at": "2026-12-13T18:58:42.049136",
       "alert_history": [
         "NEW"
       ]
@@ -700,7 +702,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T20:29:47.355134",
-      "last_alert_at": "2026-12-12T21:17:00.908904",
+      "last_alert_at": "2026-12-13T18:58:42.049124",
       "alert_history": [
         "NEW"
       ]
@@ -719,7 +721,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-12T21:17:00.908909",
+      "last_alert_at": "2026-12-13T18:58:42.049133",
       "alert_history": [
         "NEW"
       ]
@@ -758,7 +760,27 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-10T20:12:19.127889",
-      "last_alert_at": "2026-12-12T21:17:00.908897",
+      "last_alert_at": "2026-12-13T18:58:42.051040",
+      "alert_history": [
+        "NEW",
+        "D-7"
+      ]
+    },
+    {
+      "id": "68de2f844140cd17",
+      "title": "일본군 성노예제 문제를 기억하는 평화나비네트워크",
+      "organizer": "일본군 성노예제 문제를 기억하는 평화나비네트워크",
+      "category": "대외/봉사활동",
+      "target": "대학생",
+      "apply_start": "2026-12-08",
+      "apply_end": "2027-01-31",
+      "event_date": null,
+      "url": "https://www.instagram.com/peacenabi_network?avpt=MWg5dTd6emI4MTZ2dg==",
+      "description": "응모주제 대외/봉사활동 모집개요 - 알찬 세미나부터 역사지 탐방, 교육봉사까지! 배경지식이 없어도 관심만 있다면 누구나 환영합니다! 관련 배경지식이 없어도 괜찮습니다 평화나비는 일본군 성노예제 문제의 정의로운 해결을 위해 시작한 전국 대학생 연합동아리입니다. 폭넓은 역사를 배우고 기억하며, 전쟁 없는 세상을 만들기 위해 대학생이 할 수 있는 활동을 함께 만들어갑니다. 활동내용 [세미나 & 토론] - 일본군 성노예제 문제, 5.18광주민주화운동, 제주4.3, 국제사회와 평화, 인권 문제까지! 다양한 주제로 공부하고 서로의 생각을 나눕니다. [역사지 탐방활동] * 역사의 현장을 직접 찾아갑니다 - 제주 4·3 평화기행 - 광주 5·18 역사기행 - 5·18 성폭력 피해자 간담회 - 전쟁과여성인권박물관 관람 *",
+      "source": "coworker",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-13T18:58:07.499884",
+      "last_alert_at": "2026-12-13T18:58:42.051045",
       "alert_history": [
         "NEW"
       ]
