@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T19:38:52.189137",
-  "last_digest_date": "2026-12-14",
+  "updated_at": "2026-12-16T01:38:32.636354",
+  "last_digest_date": "2026-12-16",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 2,
     "daker": 0,
-    "thinkyou": 6,
-    "coworker": 2,
+    "thinkyou": 3,
+    "coworker": 1,
     "contestkorea": 1
   },
   "partial_digest_date": null,
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-14T19:38:52.187097",
+      "last_alert_at": "2026-12-16T01:38:32.634562",
       "alert_history": [
         "NEW"
       ]
@@ -449,7 +449,7 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160020",
       "description": "",
       "source": "contestkorea",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-22T16:06:22.573067",
       "last_alert_at": "2026-12-14T19:38:52.187032",
       "alert_history": [
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-14T19:38:52.187083",
+      "last_alert_at": "2026-12-16T01:38:32.634548",
       "alert_history": [
         "NEW"
       ]
@@ -641,7 +641,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-14T19:38:52.187075",
+      "last_alert_at": "2026-12-16T01:38:32.634543",
       "alert_history": [
         "NEW",
         "D-7"
@@ -661,7 +661,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-14T19:38:52.187092",
+      "last_alert_at": "2026-12-16T01:38:32.634553",
       "alert_history": [
         "NEW"
       ]
@@ -702,7 +702,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T20:29:47.355134",
-      "last_alert_at": "2026-12-14T19:38:52.189106",
+      "last_alert_at": "2026-12-16T01:38:32.634546",
       "alert_history": [
         "NEW",
         "D-7"
@@ -722,7 +722,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-14T19:38:52.187086",
+      "last_alert_at": "2026-12-16T01:38:32.634551",
       "alert_history": [
         "NEW"
       ]
@@ -761,7 +761,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-10T20:12:19.127889",
-      "last_alert_at": "2026-12-14T19:38:52.187071",
+      "last_alert_at": "2026-12-16T01:38:32.634502",
       "alert_history": [
         "NEW",
         "D-7"
@@ -781,7 +781,26 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-14T19:38:52.187100",
+      "last_alert_at": "2026-12-16T01:38:32.634564",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "5ab3b17dbf3b97bc",
+      "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "organizer": "과학기술정보통신부",
+      "category": "학술/논문, 과학/공학",
+      "target": "- 공통: 국내·외 누구나, 개인 또는 팀(대표 포함 최대 6명)\r\n- 팀 대표: 한국 국적자여야 하며, 기관 소속인 경우 국내 기관 소속이어야 함 (개인 참가자 동일, 팀원은 국적·소속 무관)\r\n- Track1: 팀 대표는 신진연구자(박사학위 취득 7년 이내) 또는 이공계 학·석·박사여야 함 (재학생·휴학생·수료생·27년 2월 졸업예정자 포함)\r\n- Track2: 도메인 연구자와 AI 전문가 간 팀 구성이 원칙 (AI 전문성을 갖춘 도메인 연",
+      "apply_start": "2026-12-11",
+      "apply_end": "2027-01-07",
+      "event_date": null,
+      "url": "https://aifactory.space/ko/page/ask",
+      "description": "- Track1: AI 활용 과학기술 문제해결 (지정주제)\r\n  · 기반바이오, 반도체, 산업공학, 소재, 수학, 신약 등 6대 분야\r\n- Track2: 과학기술 연구개발을 위한 도메인 특화 AI Agent 개발 (자유주제)\r\n  · 분야 데이터·도구와 연동해 가설 수립, 실험 설계·수행, 분석 등 연구 핵심 단계를 수행하는 AI Agent",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-16T01:37:46.223932",
+      "last_alert_at": "2026-12-16T01:38:32.636307",
       "alert_history": [
         "NEW"
       ]
