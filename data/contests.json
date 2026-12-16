@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T01:38:32.636354",
+  "updated_at": "2026-12-16T19:10:22.581432",
   "last_digest_date": "2026-12-16",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 2,
     "daker": 0,
     "thinkyou": 3,
-    "coworker": 1,
-    "contestkorea": 1
+    "coworker": 2,
+    "contestkorea": 2
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
