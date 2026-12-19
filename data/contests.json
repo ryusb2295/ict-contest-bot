@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T11:03:11.433116",
-  "last_digest_date": "2026-12-18",
+  "updated_at": "2026-12-19T10:59:18.994979",
+  "last_digest_date": "2026-12-19",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 2,
     "daker": 0,
     "thinkyou": 3,
-    "coworker": 1,
-    "contestkorea": 4
+    "coworker": 2,
+    "contestkorea": 3
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-18T11:03:11.431314",
+      "last_alert_at": "2026-12-19T10:59:18.992878",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-18T11:03:11.431302",
+      "last_alert_at": "2026-12-19T10:59:18.992863",
       "alert_history": [
         "NEW"
       ]
@@ -641,11 +641,12 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-01T20:40:44.181451",
-      "last_alert_at": "2026-12-18T11:03:11.431294",
+      "last_alert_at": "2026-12-19T10:59:18.994947",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -662,7 +663,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-18T11:03:11.431306",
+      "last_alert_at": "2026-12-19T10:59:18.992870",
       "alert_history": [
         "NEW"
       ]
@@ -703,7 +704,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-04T20:29:47.355134",
-      "last_alert_at": "2026-12-18T11:03:11.433087",
+      "last_alert_at": "2026-12-19T10:59:18.992860",
       "alert_history": [
         "NEW",
         "D-7",
@@ -724,7 +725,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-18T11:03:11.431304",
+      "last_alert_at": "2026-12-19T10:59:18.992866",
       "alert_history": [
         "NEW"
       ]
@@ -763,11 +764,12 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-10T20:12:19.127889",
-      "last_alert_at": "2026-12-18T11:03:11.431230",
+      "last_alert_at": "2026-12-19T10:59:18.994938",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -784,7 +786,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-18T11:03:11.431317",
+      "last_alert_at": "2026-12-19T10:59:18.992881",
       "alert_history": [
         "NEW"
       ]
@@ -803,7 +805,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-18T11:03:11.431309",
+      "last_alert_at": "2026-12-19T10:59:18.992874",
       "alert_history": [
         "NEW"
       ]
