@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T10:58:14.959275",
-  "last_digest_date": "2026-12-21",
+  "updated_at": "2026-12-22T12:46:33.006799",
+  "last_digest_date": "2026-12-22",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 2,
     "daker": 0,
     "thinkyou": 3,
-    "coworker": 1,
+    "coworker": 0,
     "contestkorea": 3
   },
   "partial_digest_date": null,
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-21T10:58:14.957013",
+      "last_alert_at": "2026-12-22T12:46:33.001032",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-21T10:58:14.957000",
+      "last_alert_at": "2026-12-22T12:46:33.000977",
       "alert_history": [
         "NEW"
       ]
@@ -663,7 +663,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-21T10:58:14.957006",
+      "last_alert_at": "2026-12-22T12:46:33.001027",
       "alert_history": [
         "NEW"
       ]
@@ -702,7 +702,7 @@
       "url": "https://aifactory.space/ko/competitions/9326",
       "description": "\"내가 매번 묻지 않아도 무엇을 해야 하는지 알아차리고, 실제로 도움이 되는 다음 단계까지 준비할 수 있는가?\" - 랭체인 Deep Agents로 한 사람의 업무·학습·생활을 돕는 AI 에이전트 개발\r\n- 분야와 화면 형태는 자유이며, 각 작품이 자기 사용자의 문제를 얼마나 잘 해결하는지 같은 기준으로 심사 [주제 예시] 1) 업무 비서: 수정 견적으로 금액이 결재 한도를 넘으면 결재 요청을 준비\r\n2) 학습 코치: 같은 개념에서 다시 틀리면 난이도 대신 설명 방식을 바꿈\r\n3) 기회 탐색 비서: 마감이 임박해도 지원 자격이 맞지 않으면 추천하지 않음\r\n4) 생활 일정 비서: 장소 변경으로 이동이 어려워지면 대안을 제시 [최소 구현 범위] - 사용자: 대상, 목표, 선호 한 가지를 정의\r\n- 입력: 파일 도",
       "source": "thinkyou",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-12-04T20:29:47.355134",
       "last_alert_at": "2026-12-21T10:58:14.956955",
       "alert_history": [
@@ -726,7 +726,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-21T10:58:14.957004",
+      "last_alert_at": "2026-12-22T12:46:33.001023",
       "alert_history": [
         "NEW"
       ]
@@ -787,7 +787,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-21T10:58:14.957015",
+      "last_alert_at": "2026-12-22T12:46:33.001034",
       "alert_history": [
         "NEW"
       ]
@@ -806,7 +806,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-21T10:58:14.957010",
+      "last_alert_at": "2026-12-22T12:46:33.001029",
       "alert_history": [
         "NEW"
       ]
