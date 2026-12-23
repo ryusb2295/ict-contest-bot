@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:46:33.006799",
-  "last_digest_date": "2026-12-22",
+  "updated_at": "2026-12-23T12:14:50.886118",
+  "last_digest_date": "2026-12-23",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 2,
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-22T12:46:33.001032",
+      "last_alert_at": "2026-12-23T12:14:50.884722",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-22T12:46:33.000977",
+      "last_alert_at": "2026-12-23T12:14:50.884688",
       "alert_history": [
         "NEW"
       ]
@@ -663,7 +663,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-22T12:46:33.001027",
+      "last_alert_at": "2026-12-23T12:14:50.884719",
       "alert_history": [
         "NEW"
       ]
@@ -726,7 +726,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-22T12:46:33.001023",
+      "last_alert_at": "2026-12-23T12:14:50.884717",
       "alert_history": [
         "NEW"
       ]
@@ -787,7 +787,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-22T12:46:33.001034",
+      "last_alert_at": "2026-12-23T12:14:50.884724",
       "alert_history": [
         "NEW"
       ]
@@ -806,7 +806,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-22T12:46:33.001029",
+      "last_alert_at": "2026-12-23T12:14:50.884721",
       "alert_history": [
         "NEW"
       ]
