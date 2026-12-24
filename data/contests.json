@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T12:14:50.886118",
-  "last_digest_date": "2026-12-23",
+  "updated_at": "2026-12-24T12:07:29.451210",
+  "last_digest_date": "2026-12-24",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 2,
+    "wevity": 1,
     "daker": 0,
     "thinkyou": 3,
     "coworker": 0,
@@ -381,14 +381,14 @@
       "category": "학문•과학•IT",
       "target": "대학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생",
       "apply_start": "2026-11-16",
-      "apply_end": "2027-01-10",
+      "apply_end": "2027-12-24",
       "event_date": null,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
       "description": "",
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-23T12:14:50.884722",
+      "last_alert_at": "2026-12-24T12:07:29.447994",
       "alert_history": [
         "NEW"
       ]
@@ -600,9 +600,10 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-23T12:14:50.884688",
+      "last_alert_at": "2026-12-24T12:07:29.451156",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -663,7 +664,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-23T12:14:50.884719",
+      "last_alert_at": "2026-12-24T12:07:29.447987",
       "alert_history": [
         "NEW"
       ]
@@ -726,7 +727,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-23T12:14:50.884717",
+      "last_alert_at": "2026-12-24T12:07:29.447984",
       "alert_history": [
         "NEW"
       ]
@@ -787,7 +788,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-23T12:14:50.884724",
+      "last_alert_at": "2026-12-24T12:07:29.447991",
       "alert_history": [
         "NEW"
       ]
@@ -806,7 +807,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-23T12:14:50.884721",
+      "last_alert_at": "2026-12-24T12:07:29.447989",
       "alert_history": [
         "NEW"
       ]
