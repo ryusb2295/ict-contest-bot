@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T11:58:40.721257",
-  "last_digest_date": "2026-12-25",
+  "updated_at": "2026-12-26T11:52:44.583112",
+  "last_digest_date": "2026-12-26",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 1,
+    "wevity": 0,
     "daker": 0,
     "thinkyou": 3,
     "coworker": 0,
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-25T11:58:40.719235",
+      "last_alert_at": "2026-12-26T11:52:44.581321",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-25T11:58:40.719181",
+      "last_alert_at": "2026-12-26T11:52:44.581265",
       "alert_history": [
         "NEW",
         "D-7"
@@ -664,7 +664,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-25T11:58:40.719226",
+      "last_alert_at": "2026-12-26T11:52:44.581314",
       "alert_history": [
         "NEW"
       ]
@@ -727,9 +727,10 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-25T11:58:40.719222",
+      "last_alert_at": "2026-12-26T11:52:44.583077",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -788,7 +789,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-25T11:58:40.719232",
+      "last_alert_at": "2026-12-26T11:52:44.581319",
       "alert_history": [
         "NEW"
       ]
@@ -807,7 +808,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-25T11:58:40.719229",
+      "last_alert_at": "2026-12-26T11:52:44.581316",
       "alert_history": [
         "NEW"
       ]
