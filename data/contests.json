@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T11:25:10.296080",
-  "last_digest_date": "2026-12-27",
+  "updated_at": "2026-12-28T11:45:40.621441",
+  "last_digest_date": "2026-12-28",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 0,
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-27T11:25:10.293897",
+      "last_alert_at": "2026-12-28T11:45:40.619936",
       "alert_history": [
         "NEW"
       ]
@@ -600,10 +600,11 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-27T11:25:10.293836",
+      "last_alert_at": "2026-12-28T11:45:40.621408",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -664,9 +665,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-27T11:25:10.293887",
+      "last_alert_at": "2026-12-28T11:45:40.621412",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -727,7 +729,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-27T11:25:10.293883",
+      "last_alert_at": "2026-12-28T11:45:40.619918",
       "alert_history": [
         "NEW",
         "D-7"
@@ -789,7 +791,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-27T11:25:10.293893",
+      "last_alert_at": "2026-12-28T11:45:40.619929",
       "alert_history": [
         "NEW"
       ]
@@ -808,7 +810,45 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-27T11:25:10.293890",
+      "last_alert_at": "2026-12-28T11:45:40.619924",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "7d7b90a96fd8a4f2",
+      "title": "DEEPX NPU Physical AI Challenge 2027 ; Make It Real",
+      "organizer": "(주)딥엑스, 한국AI반도체팹리스산업협회, 서울대학교 AI반도체대학원사업단",
+      "category": "과학/공학",
+      "target": "- 국내외 대학 학부생, 대학원생, 휴학생 - 개인 또는 5명 이하의 팀 (타 대학 학생과 연합팀 가능) - 1인 1팀만 참가 가능 - NPU 개발 경험이 없어도 참가 가능 (기술교육 및 멘토링 제공)",
+      "apply_start": "2026-12-28",
+      "apply_end": "2027-01-08",
+      "event_date": null,
+      "url": "http://challenge.deepx.ai",
+      "description": "[대회 개요] 딥엑스 AI 반도체(NPU)로 실제 기기에서 작동하는 AI를 만드는 대학(원)생 경진대회입니다. 본선에 진출한 50개 팀 전원에게 NPU 개발키트를 무상으로 제공하며, 약 5주간 직접 피지컬 AI를 개발합니다. [모집 트랙] (접수 시 1개 선택) - Track 1. Vision: 객체 검출 및 추적, 불량 검사, 로봇 및 드론 실시간 인식, 엣지 카메라 영상 분석 등 (Model Zoo 529개 모델 제공) - Track 2. LLM/VLM: 4B 이하 경량 언어모델 및 시각-언어모델 기반 온디바이스 AI, 이미지 질의응답, 음성 및 텍스트 비서, 경량화 및 양자화 최적화 등 [주최 및 후원] - 주최: (주)딥엑스, 한국AI반도체팹리스산업협회, 서울대학교 AI반도체대학원사업단 - 후원: 과",
+      "source": "thinkyou",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-28T11:44:57.761468",
+      "last_alert_at": "2026-12-28T11:45:40.621417",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "ccab24f60cb93a3b",
+      "title": "제1회 AI 문해력 경진대회",
+      "organizer": "국제AI실무자격검정원",
+      "category": "학문•과학•IT",
+      "target": "대학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자 ▶\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t( 만 18세 이상 )",
+      "apply_start": "2026-12-27",
+      "apply_end": "2027-01-31",
+      "event_date": null,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612270001",
+      "description": "",
+      "source": "contestkorea",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-28T11:45:21.695428",
+      "last_alert_at": "2026-12-28T11:45:40.621419",
       "alert_history": [
         "NEW"
       ]
