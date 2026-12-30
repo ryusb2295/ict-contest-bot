@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T13:37:43.486017",
-  "last_digest_date": "2026-12-29",
+  "updated_at": "2026-12-30T12:24:44.405019",
+  "last_digest_date": "2026-12-30",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 0,
     "daker": 0,
-    "thinkyou": 4,
+    "thinkyou": 3,
     "coworker": 1,
     "contestkorea": 3
   },
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-29T13:37:43.483500",
+      "last_alert_at": "2026-12-30T12:24:44.403165",
       "alert_history": [
         "NEW"
       ]
@@ -600,11 +600,12 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-29T13:37:43.483433",
+      "last_alert_at": "2026-12-30T12:24:44.404972",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -665,7 +666,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-29T13:37:43.483485",
+      "last_alert_at": "2026-12-30T12:24:44.403148",
       "alert_history": [
         "NEW",
         "D-7"
@@ -729,10 +730,11 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-29T13:37:43.483481",
+      "last_alert_at": "2026-12-30T12:24:44.404981",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -791,7 +793,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-29T13:37:43.483492",
+      "last_alert_at": "2026-12-30T12:24:44.403156",
       "alert_history": [
         "NEW"
       ]
@@ -810,7 +812,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-29T13:37:43.483488",
+      "last_alert_at": "2026-12-30T12:24:44.403151",
       "alert_history": [
         "NEW"
       ]
@@ -829,7 +831,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:44:57.761468",
-      "last_alert_at": "2026-12-29T13:37:43.483490",
+      "last_alert_at": "2026-12-30T12:24:44.403153",
       "alert_history": [
         "NEW"
       ]
@@ -848,7 +850,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:45:21.695428",
-      "last_alert_at": "2026-12-29T13:37:43.483494",
+      "last_alert_at": "2026-12-30T12:24:44.403161",
       "alert_history": [
         "NEW"
       ]
