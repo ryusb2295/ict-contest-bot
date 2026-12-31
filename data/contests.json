@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T12:24:44.405019",
-  "last_digest_date": "2026-12-30",
+  "updated_at": "2026-12-31T12:33:56.417200",
+  "last_digest_date": "2026-12-31",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 0,
     "daker": 0,
     "thinkyou": 3,
     "coworker": 1,
-    "contestkorea": 3
+    "contestkorea": 4
   },
   "partial_digest_date": null,
   "partial_digest_ids": [],
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-30T12:24:44.403165",
+      "last_alert_at": "2026-12-31T12:33:56.415661",
       "alert_history": [
         "NEW"
       ]
@@ -600,7 +600,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-11-26T13:52:07.426288",
-      "last_alert_at": "2026-12-30T12:24:44.404972",
+      "last_alert_at": "2026-12-31T12:33:56.415594",
       "alert_history": [
         "NEW",
         "D-7",
@@ -666,7 +666,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-30T12:24:44.403148",
+      "last_alert_at": "2026-12-31T12:33:56.415643",
       "alert_history": [
         "NEW",
         "D-7"
@@ -730,7 +730,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-30T12:24:44.404981",
+      "last_alert_at": "2026-12-31T12:33:56.415640",
       "alert_history": [
         "NEW",
         "D-7",
@@ -793,7 +793,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-30T12:24:44.403156",
+      "last_alert_at": "2026-12-31T12:33:56.415655",
       "alert_history": [
         "NEW"
       ]
@@ -812,9 +812,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-30T12:24:44.403151",
+      "last_alert_at": "2026-12-31T12:33:56.417171",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -831,7 +832,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:44:57.761468",
-      "last_alert_at": "2026-12-30T12:24:44.403153",
+      "last_alert_at": "2026-12-31T12:33:56.415649",
       "alert_history": [
         "NEW"
       ]
@@ -850,7 +851,26 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:45:21.695428",
-      "last_alert_at": "2026-12-30T12:24:44.403161",
+      "last_alert_at": "2026-12-31T12:33:56.415659",
+      "alert_history": [
+        "NEW"
+      ]
+    },
+    {
+      "id": "645e74034598dc05",
+      "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+      "organizer": "키움증권",
+      "category": "학문•과학•IT",
+      "target": "대학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생",
+      "apply_start": "2026-12-17",
+      "apply_end": "2027-01-22",
+      "event_date": null,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041",
+      "description": "",
+      "source": "contestkorea",
+      "status": "ACTIVE",
+      "discovered_at": "2026-12-31T12:33:44.786583",
+      "last_alert_at": "2026-12-31T12:33:56.417176",
       "alert_history": [
         "NEW"
       ]
