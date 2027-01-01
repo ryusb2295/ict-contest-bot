@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T12:33:56.417200",
-  "last_digest_date": "2026-12-31",
+  "updated_at": "2027-01-01T12:42:19.478826",
+  "last_digest_date": "2027-01-01",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
-    "wevity": 0,
+    "wevity": 1,
     "daker": 0,
     "thinkyou": 3,
     "coworker": 1,
@@ -280,7 +280,7 @@
       "url": "https://edit.modupub.com",
       "description": "",
       "source": "wevity",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-19T01:26:07.207003+09:00",
       "last_alert_at": "2026-11-19T01:26:22.590528",
       "alert_history": [
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2026-12-31T12:33:56.415661",
+      "last_alert_at": "2027-01-01T12:42:19.477029",
       "alert_history": [
         "NEW"
       ]
@@ -598,7 +598,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdrdnGnaqUsKpmN33-RP1ZmH8E2VsgDFI5CxDgU_BUmqCaegA/viewform",
       "description": "응모주제 대외/봉사활동 모집개요 (상시모집) - 안녕하세요! 데이터에 대한 열정과 호기심을 가진 여러분을 위한 빅데이터 공모전 대학 연합동아리를 소개합니다! 우리 LOGICAL은 다양한 전공의 학생들이 모여 데이터 분석의 재미를 함께 나누고, 여러 공모전에서의 실질적 성과와 목표로 활동하는 동아리입니다. 데이터의 힘을 통해 사회의 다양한 문제를 해결하고, 실질적인 경험을 쌓고자 하는 모든 분들을 환영합니다! 활동내용 - 정기 회의 : 매주 정기적으로 모여 프로젝트 진행 상황을 공유하며 아이디어를 논의합니다! 각 팀은 자신의 진행 상황을 발표하고, 다른 팀원들로부터 피드백을 받아 더욱 발전할 수 있는 기회를 가집니다! - 프로젝트 주제 선정: 공모전 참가를 위한 데이터 분석 주제를 선정하고, 팀을 구성하여 프",
       "source": "coworker",
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "discovered_at": "2026-11-26T13:52:07.426288",
       "last_alert_at": "2026-12-31T12:33:56.415594",
       "alert_history": [
@@ -666,10 +666,11 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2026-12-31T12:33:56.415643",
+      "last_alert_at": "2027-01-01T12:42:19.478795",
       "alert_history": [
         "NEW",
-        "D-7"
+        "D-7",
+        "D-3"
       ]
     },
     {
@@ -730,11 +731,12 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2026-12-31T12:33:56.415640",
+      "last_alert_at": "2027-01-01T12:42:19.478785",
       "alert_history": [
         "NEW",
         "D-7",
-        "D-3"
+        "D-3",
+        "D-1"
       ]
     },
     {
@@ -793,7 +795,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2026-12-31T12:33:56.415655",
+      "last_alert_at": "2027-01-01T12:42:19.477023",
       "alert_history": [
         "NEW"
       ]
@@ -812,7 +814,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2026-12-31T12:33:56.417171",
+      "last_alert_at": "2027-01-01T12:42:19.477012",
       "alert_history": [
         "NEW",
         "D-7"
@@ -832,9 +834,10 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:44:57.761468",
-      "last_alert_at": "2026-12-31T12:33:56.415649",
+      "last_alert_at": "2027-01-01T12:42:19.478799",
       "alert_history": [
-        "NEW"
+        "NEW",
+        "D-7"
       ]
     },
     {
@@ -851,7 +854,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:45:21.695428",
-      "last_alert_at": "2026-12-31T12:33:56.415659",
+      "last_alert_at": "2027-01-01T12:42:19.477025",
       "alert_history": [
         "NEW"
       ]
@@ -870,7 +873,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-31T12:33:44.786583",
-      "last_alert_at": "2026-12-31T12:33:56.417176",
+      "last_alert_at": "2027-01-01T12:42:19.477020",
       "alert_history": [
         "NEW"
       ]
