@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T12:42:19.478826",
-  "last_digest_date": "2027-01-01",
+  "updated_at": "2027-01-02T12:16:29.991694",
+  "last_digest_date": "2027-01-02",
   "last_test_digest_date": "2026-11-22",
   "source_counts": {
     "wevity": 1,
     "daker": 0,
-    "thinkyou": 3,
+    "thinkyou": 2,
     "coworker": 1,
     "contestkorea": 4
   },
@@ -388,7 +388,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-11-22T16:06:16.179911",
-      "last_alert_at": "2027-01-01T12:42:19.477029",
+      "last_alert_at": "2027-01-02T12:16:29.989490",
       "alert_history": [
         "NEW"
       ]
@@ -666,7 +666,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-03T03:06:08.357036",
-      "last_alert_at": "2027-01-01T12:42:19.478795",
+      "last_alert_at": "2027-01-02T12:16:29.989469",
       "alert_history": [
         "NEW",
         "D-7",
@@ -731,7 +731,7 @@
       "source": "wevity",
       "status": "ACTIVE",
       "discovered_at": "2026-12-09T16:35:43.613945+09:00",
-      "last_alert_at": "2027-01-01T12:42:19.478785",
+      "last_alert_at": "2027-01-02T12:16:29.989427",
       "alert_history": [
         "NEW",
         "D-7",
@@ -795,7 +795,7 @@
       "source": "coworker",
       "status": "ACTIVE",
       "discovered_at": "2026-12-13T18:58:07.499884",
-      "last_alert_at": "2027-01-01T12:42:19.477023",
+      "last_alert_at": "2027-01-02T12:16:29.989482",
       "alert_history": [
         "NEW"
       ]
@@ -814,7 +814,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-16T01:37:46.223932",
-      "last_alert_at": "2027-01-01T12:42:19.477012",
+      "last_alert_at": "2027-01-02T12:16:29.989473",
       "alert_history": [
         "NEW",
         "D-7"
@@ -834,7 +834,7 @@
       "source": "thinkyou",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:44:57.761468",
-      "last_alert_at": "2027-01-01T12:42:19.478799",
+      "last_alert_at": "2027-01-02T12:16:29.989476",
       "alert_history": [
         "NEW",
         "D-7"
@@ -854,7 +854,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-28T11:45:21.695428",
-      "last_alert_at": "2027-01-01T12:42:19.477025",
+      "last_alert_at": "2027-01-02T12:16:29.989484",
       "alert_history": [
         "NEW"
       ]
@@ -873,7 +873,7 @@
       "source": "contestkorea",
       "status": "ACTIVE",
       "discovered_at": "2026-12-31T12:33:44.786583",
-      "last_alert_at": "2027-01-01T12:42:19.477020",
+      "last_alert_at": "2027-01-02T12:16:29.989479",
       "alert_history": [
         "NEW"
       ]
